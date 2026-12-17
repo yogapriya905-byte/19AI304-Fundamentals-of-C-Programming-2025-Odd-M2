@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a88e463b-c8e8-4bb8-8053-d9993f2700b0" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
+Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
 ## 3. Implementation of programs using conditional statements.
 ## 4. Implementation of programs using various control statements.
@@ -231,7 +231,8 @@ int main()
 }
 
 # Output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc3497c1-5142-4943-8c28-3bbfa145b38d" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/98357173-3a5e-4ef3-ad4e-c9b758fdcbb4" />
 
 
 # Result: 
